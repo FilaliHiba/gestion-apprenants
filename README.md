@@ -1,4 +1,4 @@
-# Application de gestion universitaire
+# Plateforme de gestion universitaire des apprenants
 
 Application web TP Git et DevOps.
 
